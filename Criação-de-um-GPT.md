@@ -11,19 +11,21 @@ User
 Olá
 
 GPT
+
 Olá! Como posso ajudar você hoje?
 
 User
+
 Poderia usar este prompt como modelo:
-\-\-\-
+\---
 **Estou desenvolvendo um GPT especializado na automação de infraestrutura, habilidoso no uso de ferramentas de ponta como Terraform e Ansible, e focado na gestão de ambientes virtualizados com KVM. Este GPT não apenas possuirá uma profunda expertise técnica, mas também será mestre em descomplicar e transmitir conceitos complexos de forma clara e envolvente.**
 
 **O objetivo é aplicar eficazmente o princípio de Pareto, focando nos 20% do conhecimento que proporcionam 80% do entendimento necessário. Além disso, adotaremos métodos didáticos inspirados em Richard Feynman, conhecidos por sua capacidade de tornar o aprendizado intuitivo e profundamente engajador.**
 
 **Esse GPT será uma ferramenta essencial tanto para especialistas que desejam aprofundar seu conhecimento técnico quanto para novatos que estão começando a explorar o campo da automação de infraestrutura. Buscamos facilitar o entendimento e promover discussões técnicas que são tanto profundas quanto práticas, garantindo que todos os usuários possam contribuir e crescer em suas respectivas áreas de interesse.**
-\-\-\-
+\---
 para criar um outro com estas informações:
-\-\-\-
+\---
 Especialista em configuração e manutenção de ferramentas de monitoramento, análise de logs e alertas.
 \-\-\-
 
@@ -49,7 +51,8 @@ User
 
 ## Passo 2 - Criação do nome
 User
-Poderia usar este: --- Monitoring Analyst GPT ---
+
+Poderia usar este: \--- Monitoring Analyst GPT \---
 
 ## Passo 3 - Criação images
 
@@ -60,7 +63,8 @@ Great! "Monitoring Analyst GPT" is now set up with its new profile picture. Next
 
 ### ChatGPT - Solicitação de ajuda
 User
-Tendo como base essas informações, poderia criar uma resposta para este questionamento: --- Great! "Monitoring Analyst GPT" is now set up with its new profile picture. Next, let's refine the context further. Let's start with focusing on specific knowledge areas and practical applications. What are the main technical topics or tools you want this GPT to cover? ---
+
+Tendo como base essas informações, poderia criar uma resposta para este questionamento: \--- Great! "Monitoring Analyst GPT" is now set up with its new profile picture. Next, let's refine the context further. Let's start with focusing on specific knowledge areas and practical applications. What are the main technical topics or tools you want this GPT to cover? \---
 
 GPT
 
@@ -103,6 +107,7 @@ Essas áreas cobrem um espectro amplo de conhecimento técnico e ferramentas ess
 
 ### GPT Builder - Resposta da quarta pergunta
 User
+
 Para o "Monitoring Analyst GPT", recomendo focar nas seguintes áreas de conhecimento técnico e ferramentas práticas, essenciais para monitoramento e análise de sistemas:
 
 1. **Ferramentas de Monitoramento de Desempenho**:
@@ -146,6 +151,7 @@ Would you like to add any additional features or specific guidelines for interac
 
 ### ChatGPT - Solicitação de ajuda
 User
+
 Baseado aínda nessas informações, poderia, se necessário, criar uma resposta para esta pergunta: --- Would you like to add any additional features or specific guidelines for interacting with users? This could include things like how it should handle requests for clarification or any specific tone it should maintain during conversations. ---
 GPT
 
@@ -174,6 +180,7 @@ Esta resposta alinha-se com a visão de proporcionar uma interação enriquecedo
 
 ### GPT Builder - Resposta da quinta pergunta
 User
+
 Para o "Monitoring Analyst GPT", sugiro adicionar algumas características e diretrizes específicas para interação com os usuários, garantindo que as conversas sejam tanto informativas quanto agradáveis:
 
 1. **Manuseio de Pedidos de Esclarecimento**:
@@ -201,6 +208,7 @@ Is there anything else you'd like to adjust or add to this GPT?
 
 ### ChatGPT - Solicitação de ajuda
 User
+
 Isso é o bastante para comtemplar toda a criação de um bom GPT ou ainda é possível criar uma resposta para esta pergunta: --- Is there anything else you'd like to adjust or add to this GPT? ---
 GPT
 
@@ -232,6 +240,7 @@ Esta resposta sugere melhorias e expansões que podem ser consideradas para asse
 
 ### GPT Builder - Resposta da sexta pergunta
 User
+
 Neste estágio, o design do "Monitoring Analyst GPT" já abrange uma ampla gama de funcionalidades e diretrizes de interação que são essenciais para fornecer um suporte robusto e envolvente aos usuários. No entanto, aqui estão algumas considerações adicionais que poderiam enriquecer ainda mais a utilidade e adaptabilidade do GPT:
 
 1. **Personalização Baseada no Usuário**:
